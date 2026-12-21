@@ -26,16 +26,13 @@
 
 ## 开源作品
 
-| 项目 | 我在解决什么 |
-| --- | --- |
-| [terminal-setup](https://github.com/webxiongda/terminal-setup) | 一条命令装好 macOS/Linux 终端：Zsh + Catppuccin Starship + eza/bat/fd/rg/fzf/zoxide/lazygit，支持 `--dry-run` 和自动备份 |
-| [java-study](https://github.com/webxiongda/java-study) | Java 系统化学习 + 在线闯关平台：Spring Boot + Vue 3 + 完整 CI/CD |
-| [codegraph](https://github.com/webxiongda/codegraph) | TS/JS 依赖可视化，快速发现循环依赖；本地优先，带在线 Demo |
-| [tokenlens](https://github.com/webxiongda/tokenlens) | 解析本地 JSONL，看清 Claude Code 的 token 用量与成本；数据不出机器 |
-| [slopcheck](https://github.com/webxiongda/slopcheck) | 中英文 AI 文本检测与改写，纯浏览器运行，带左右对照评分 |
-| [drop2md](https://github.com/webxiongda/drop2md) | 拖入 PDF / DOCX / HTML 即转干净 Markdown，零上传 |
-| [skillvault](https://github.com/webxiongda/skillvault) | 本地 Agent Skills（SKILL.md）管理器：浏览、安装、整理，离线可用 |
-| [xs-hot-open-source-portal](https://github.com/webxiongda/xs-hot-open-source-portal) | 以上工具的在线体验门户，React + GitHub Pages |
+后续开发集中在下面三个项目，每个都能直接跑、直接看。
+
+| 项目 | 我在解决什么 | 在线体验 |
+| --- | --- | --- |
+| [ai-workstation](https://github.com/webxiongda/ai-workstation) | 把一台新 Mac 变成能直接开工的 AI 开发机：软件 + 终端 + OpenCode V2 + Orca + Magpie，一条 `./bootstrap.sh --yes` 装完，覆盖前先备份、可自测、可回滚 | 本地运行 |
+| [fullstack-365](https://github.com/webxiongda/fullstack-365) | 前端转 Java 全栈 / AI 应用研发的 365 天学习站：每天图解 + 可运行代码 + 回忆卡，代码在 JDK 21 / Python 3.12 / Node 24 上实际跑过，带间隔复习与模拟面试 | [打开](http://47.93.15.207:8090/) |
+| [resumeTemplateWebsite](https://github.com/webxiongda/resumeTemplateWebsite) | 个人履历站：Next.js 16 + TypeScript strict，书写式排版，带真实后端与流式 AI 问答，每次提问展示前端 / 后端 / 大模型各阶段真实耗时 | [打开](http://47.93.15.207:8085/) |
 
 ## 现在关注
 
