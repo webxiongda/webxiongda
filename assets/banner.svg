@@ -1,33 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="polarbear · Full-stack Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="polarBear · AI Agent Engineer · AI Full-stack Engineer · Java / Python / TypeScript">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#080512"/>
-      <stop offset="100%" stop-color="#160a24"/>
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#101a2e"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ff2a9d"/>
-      <stop offset="100%" stop-color="#00f0ff"/>
+      <stop offset="0%" stop-color="#7c5cff"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#a050ff" stroke-opacity="0.12" stroke-width="1"/>
+      <path d="M40 0H0V40" fill="none" stroke="#3b82f6" stroke-opacity="0.10" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="240" fill="url(#bg)"/>
-  <rect width="1200" height="240" fill="url(#grid)"/>
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#grid)"/>
   <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
-  <circle cx="1080" cy="120" r="150" fill="#a050ff" fill-opacity="0.10"/>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
-    <text x="64" y="58" fill="#7d8590" font-size="16" letter-spacing="4">GITHUB PROFILE · WEBXIONGDA</text>
-    <text x="60" y="124" fill="#f0f6fc" font-size="52" font-weight="700" letter-spacing="1">POLARBEAR</text>
-    <text x="64" y="166" fill="#c9d1d9" font-size="22" letter-spacing="2">Full-stack Engineer · 8+ Years of Experience</text>
-    <text x="64" y="204" fill="#00f0ff" font-size="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Java / Backend / Node.js / Go / React / TypeScript</text>
+    <text x="64" y="56" fill="#7d8590" font-size="15" letter-spacing="4">GITHUB · WEBXIONGDA · 8+ YEARS</text>
+    <text x="60" y="118" fill="#f0f6fc" font-size="54" font-weight="700" letter-spacing="1">polarBear</text>
+    <text x="64" y="160" fill="#c9d1d9" font-size="24" letter-spacing="1">AI Agent Engineer · AI Full-stack Engineer</text>
   </g>
 
-  <g transform="translate(1010 52)" fill="none" stroke="#ff2a9d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
-    <path d="M28 8 L0 60 L28 112"/>
-    <path d="M92 8 L120 60 L92 112"/>
-    <path d="M72 2 L48 118"/>
+  <!-- 三栈标签：Java / Python / TypeScript -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">
+    <rect x="64" y="186" width="150" height="38" rx="8" fill="#f89820" fill-opacity="0.14" stroke="#f89820" stroke-opacity="0.6"/>
+    <text x="139" y="211" fill="#fbbf6a" text-anchor="middle">Java · Spring</text>
+    <rect x="228" y="186" width="170" height="38" rx="8" fill="#3776ab" fill-opacity="0.18" stroke="#4b8bbe" stroke-opacity="0.7"/>
+    <text x="313" y="211" fill="#93c5fd" text-anchor="middle">Python · FastAPI</text>
+    <rect x="412" y="186" width="190" height="38" rx="8" fill="#3178c6" fill-opacity="0.18" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <text x="507" y="211" fill="#67e8f9" text-anchor="middle">TypeScript · React</text>
+    <rect x="616" y="186" width="212" height="38" rx="8" fill="#7c5cff" fill-opacity="0.18" stroke="#7c5cff" stroke-opacity="0.7"/>
+    <text x="722" y="211" fill="#c4b5fd" text-anchor="middle">Agent · MCP · Skills</text>
+  </g>
+
+  <!-- 右侧：多 Agent 节点图 -->
+  <g transform="translate(940 40)" stroke-linecap="round">
+    <g stroke="#22d3ee" stroke-opacity="0.55" stroke-width="2" fill="none">
+      <path d="M120 90 L40 30"/>
+      <path d="M120 90 L200 30"/>
+      <path d="M120 90 L40 150"/>
+      <path d="M120 90 L200 150"/>
+    </g>
+    <circle cx="120" cy="90" r="26" fill="#7c5cff" fill-opacity="0.25" stroke="#7c5cff" stroke-width="2"/>
+    <text x="120" y="96" fill="#e9e5ff" font-size="16" font-family="ui-monospace, Menlo, monospace" text-anchor="middle">LLM</text>
+    <g fill="#0f2233" stroke="#22d3ee" stroke-width="2">
+      <circle cx="40" cy="30" r="14"/>
+      <circle cx="200" cy="30" r="14"/>
+      <circle cx="40" cy="150" r="14"/>
+      <circle cx="200" cy="150" r="14"/>
+    </g>
+    <g fill="#7d8590" font-size="12" font-family="ui-monospace, Menlo, monospace" text-anchor="middle">
+      <text x="40" y="8">plan</text>
+      <text x="200" y="8">code</text>
+      <text x="40" y="182">review</text>
+      <text x="200" y="182">verify</text>
+    </g>
   </g>
 </svg>
