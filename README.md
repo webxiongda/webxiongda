@@ -54,7 +54,7 @@ flowchart LR
 | --- | --- | --- |
 | **Java** | Spring Boot 接口与权限、接口契约与 JUnit 契约测试、大模型调用与流式输出 | [resumeTemplateWebsite](https://github.com/webxiongda/resumeTemplateWebsite) 的 Spring Boot 后端（与 Node 后端同一契约）；[fullstack-365](https://github.com/webxiongda/fullstack-365) 里 330+ 个 Java 文件在 JDK 21 上实跑 |
 | **Python** | FastAPI 服务、LangGraph 状态图 Agent、安装与集成自动化脚本 | [fullstack-365](https://github.com/webxiongda/fullstack-365) 的 LangGraph / StateGraph 示例（130+ 个 Python 文件在 Python 3.12 上实跑）；[ai-workstation](https://github.com/webxiongda/ai-workstation) 的集成安装脚本 |
-| **TypeScript / 前端** | React 19 / Next.js 16 全栈、Taro 一套代码五端（微信 / 支付宝 / mPaaS 小程序、H5、鸿蒙 App）、Vue 3 中后台 | 换电业务 C 端五端合一（公司项目）；[resumeTemplateWebsite](https://github.com/webxiongda/resumeTemplateWebsite)（Next.js 16 + TypeScript strict） |
+| **TypeScript / 前端** | React 19 / Next.js 16 全栈、Taro 一套代码五端（微信 / 支付宝 / mPaaS 小程序、H5、鸿蒙 App）、Vue 3 中后台 | C 端核心业务五端合一（公司项目）；[resumeTemplateWebsite](https://github.com/webxiongda/resumeTemplateWebsite)（Next.js 16 + TypeScript strict） |
 
 ## 代表项目
 
@@ -64,7 +64,7 @@ flowchart LR
 | **[简历知识问答 AI 全栈应用](https://github.com/webxiongda/resumeTemplateWebsite)** | Next.js 16 + Spring Boot 双后端；解析 DeepSeek SSE 只转发最终答案，以简历为唯一数据源防幻觉，live → fallback → demo 三级降级，限流 + zod + Server-Timing；e2e 用真实构建 + 双实例 + mock 上游 | [仓库](https://github.com/webxiongda/resumeTemplateWebsite) · [在线](http://47.93.15.207:8085/) |
 | **[一键复刻的 AI Agent 开发机](https://github.com/webxiongda/ai-workstation)** | OpenCode V2 + Orca + Magpie 模型网关 + 68 Skills + 18 子代理 + 6 MCP；五角色多 Agent 工程闭环；bootstrap 支持 dry-run、幂等、备份与卸载，selftest 跑正例与反例，CI 跑 shellcheck | [仓库](https://github.com/webxiongda/ai-workstation) · `./bootstrap.sh --yes` |
 | **[Java × Python × AI 应用研发 365](https://github.com/webxiongda/fullstack-365)** | Spring AI、RAG、LangGraph、可控 Agent、Evals 与 Trace 的系统化工程训练；每天图解 + 可运行代码，代码在 JDK 21 / Python 3.12 / Node 24 上实跑 | [仓库](https://github.com/webxiongda/fullstack-365) · [在线](http://47.93.15.207:8090/) |
-| **换电业务 C 端多端合一** | 一套代码跑五端；统一多端适配层与支付封装，前后端共用状态枚举，契约先行 | 公司项目 |
+| **C 端核心业务多端合一** | 一套代码跑五端；统一多端适配层与支付封装，前后端共用状态枚举，契约先行 | 公司项目 |
 
 ## 工程原则
 
